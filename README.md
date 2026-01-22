@@ -27,7 +27,7 @@ The tracking pipeline consists of the following steps:
    <img width="483" height="271" alt="Screenshot 2026-01-22 at 4 59 45 PM" src="https://github.com/user-attachments/assets/117a32d2-2811-40b4-a6b0-35f98db0a8b7" /> <img width="483" height="271" alt="Screenshot 2026-01-22 at 5 02 12 PM" src="https://github.com/user-attachments/assets/11ea28e9-60a9-4a92-ac10-81c1d5817c6b" /> <img width="483" height="271" alt="Screenshot 2026-01-22 at 5 04 38 PM" src="https://github.com/user-attachments/assets/94c6a4cd-10f6-41dc-83f3-5981b6c04901" /> <img width="483" height="271" alt="Screenshot 2026-01-22 at 5 06 47 PM" src="https://github.com/user-attachments/assets/71a8c8fc-49d5-431f-ba95-2211147eb0e0" />
 
 ## How to Run
-1. Ensure the video file and model weights are in the same directory as `Real-time-Object-tracking.py`
+1. Ensure the video file  (`tracking.mp4`) and YOLOv5 model weights (`yolov5s.pt`) are in the same directory as `Main_code.py`
 2. `Sort_tracking.py` is a required dependency used for tracking and must be present in the directory, but it is not run directly
 3. Run the tracking script:
    ```bash
